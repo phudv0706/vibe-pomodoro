@@ -4,6 +4,13 @@ const progressBar = document.getElementById("progress-bar");
 const startPauseBtn = document.getElementById("start-pause-btn");
 const resetBtn = document.getElementById("reset-btn");
 const sessionCountEl = document.getElementById("session-count");
+const taskInput = document.getElementById("task-input");
+
+const SAVED_TASK_KEY = "vibe_pomodoro_task";
+taskInput.value = localStorage.getItem(SAVED_TASK_KEY) || "";
+taskInput.addEventListener("input", () => {
+  localStorage.setItem(SAVED_TASK_KEY, taskInput.value);
+});
 
 let currentMode = "focus";
 let totalSeconds = 25 * 60;

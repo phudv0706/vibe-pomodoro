@@ -86,11 +86,36 @@ body {
   color: #fff;
 }
 
+.task-box {
+  margin-top: 20px;
+}
+
+.task-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(15, 23, 42, 0.55);
+  color: var(--text);
+  font-size: 0.95rem;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.task-input::placeholder {
+  color: var(--muted);
+}
+
+.task-input:focus {
+  border-color: var(--accent);
+}
+
 .timer-display {
   font-size: 4.5rem;
   font-weight: 700;
   text-align: center;
-  margin: 32px 0 20px;
+  margin: 24px 0 20px;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.02em;
 }
