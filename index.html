@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Pomodoro — Đồng hồ tập trung</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Vibe Pomodoro</h1>
+      <p class="subtitle">Giữ nhịp tập trung, nghỉ ngơi đúng lúc</p>
+    </header>
+
+    <section class="card">
+      <div class="modes" role="tablist" aria-label="Chế độ hẹn giờ">
+        <button class="mode-btn active" data-mode="focus" data-minutes="25">Tập trung (25p)</button>
+        <button class="mode-btn" data-mode="short" data-minutes="5">Nghỉ ngắn (5p)</button>
+        <button class="mode-btn" data-mode="long" data-minutes="15">Nghỉ dài (15p)</button>
+      </div>
+
+      <div class="timer-display" id="timer-display">25:00</div>
+
+      <div class="progress-track">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+
+      <div class="controls">
+        <button class="btn primary" id="start-pause-btn">Bắt đầu</button>
+        <button class="btn secondary" id="reset-btn">Đặt lại</button>
+      </div>
+
+      <div class="stats">
+        <span>Phiên tập trung đã hoàn thành: <strong id="session-count">0</strong></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
